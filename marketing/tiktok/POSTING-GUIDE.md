@@ -115,3 +115,19 @@ The voice is a generated narrator voice (Kokoro, an open-source voice licensed f
 > #teachersoftiktok #teachertok #scienceteacher #lessonplanning #elementaryteacher #teachertips
 
 For both: keep the original sound (it's the voiceover) and turn ON "AI-generated content".
+
+## Video 6: Science reading worksheets (week of Nov 30)
+File: `06-science-reading-worksheet.mp4` (35 s)
+**Caption:**
+> Science worksheets that actually teach the topic 🔬 Pick a grade and a specific topic (3rd grade · Arctic tundra) → a grade-level reading passage, questions from the passage, a food chain to complete and a graph to read. Answer key included, PDF or Word. Free: launchpointeducation.com/science-worksheets
+>
+> #teachersoftiktok #teachertok #scienceteacher #elementaryteacher #3rdgradeteacher #readingcomprehension #teacherhacks
+
+## Video 7: Winter packets, 2nd and 7th grade (week of Nov 30)
+File: `07-winter-packet-2nd-7th.mp4` (27 s)
+**Caption:**
+> 2nd grade or 7th grade, winter break math in one tap ❄️ Facts, place value and word problems for 2nd; equations, integers, proportions and percents for 7th. Answer key done, new numbers for every student. Free, no sign-up: launchpointeducation.com/winter-break-math
+>
+> #teachersoftiktok #teachertok #winterbreak #mathteacher #2ndgradeteacher #7thgrademath #middleschoolteacher
+
+For both: keep the original sound (it's the voiceover) and turn ON "AI-generated content".

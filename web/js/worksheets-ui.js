@@ -64,6 +64,7 @@ App.views = App.views || {};
     if (q.get("types")) o.types = q.get("types").split(",").filter((t) => App.WS_TYPES[t]);
     else o.types = o.subject === "math" ? ["compute", "word"] : defTypes(o.subject);
     o.focus = (q.get("focus") || "").slice(0, 120);
+    if (o.subject === "science") { o.custom = true; o.passage = true; if (o.count > 16 || o.count < 6) o.count = 12; }
     o.title = (q.get("title") || "").slice(0, 120); o.leveled = false; o.versions = 1;
     W.view = "setup"; save();
     history.replaceState(null, "", "#/worksheets");
