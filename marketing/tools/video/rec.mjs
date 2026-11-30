@@ -7,6 +7,8 @@ const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { 
 const p = await ctx.newPage();
 await p.route("https://fonts.**", (r) => r.fulfill({ body: "", contentType: "text/css" })); await p.route("**/_vercel/**", (r) => r.fulfill({ body: "" }));
 await p.route("**/api/**", (r) => r.fulfill({ status: 404, body: "{}" }));
+// Optional "mock" on the first step: { "api/worksheet": "mock-file.json" } serves a saved real API response (path relative to the script).
+for (const [k, v] of Object.entries(steps[0].mock || {})) await p.route("**/" + k, (r) => r.fulfill({ json: v === true ? { ai: true } : JSON.parse(fs.readFileSync(new URL(v, "file://" + fs.realpathSync(scriptPath))) ) }));
 const CAP = `(t,card)=>{let c=document.getElementById('__cap');if(!c){c=document.createElement('div');c.id='__cap';document.body.appendChild(c)}
 c.style.cssText='position:fixed;left:16px;right:16px;bottom:56px;z-index:99999;font:800 21px/1.3 Helvetica,Arial,sans-serif;color:#fff;text-align:center;padding:12px 14px;border-radius:14px;background:rgba(15,27,61,.88);box-shadow:0 8px 24px rgba(0,0,0,.3)';c.textContent=t;
 let k=document.getElementById('__card');if(card){if(!k){k=document.createElement('div');k.id='__card';document.body.appendChild(k)}k.style.cssText='position:fixed;inset:0;z-index:99998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:36px;text-align:center;background:radial-gradient(420px 360px at 90% 0%,rgba(255,107,44,.55),transparent 60%),#0f1b3d;color:#fff;font:800 34px/1.15 Georgia,serif';k.innerHTML=card}else if(k)k.remove()}`;

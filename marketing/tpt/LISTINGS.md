@@ -217,6 +217,44 @@ For each pack: **Add new resource › Digital download**, upload the PDF, add th
 
 **Tags:** winter break homework, winter math, december math, 6th grade math review, ratios, percents, integers, equations, worksheets, answer key
 
+### 11: Winter Break Math Review (2nd Grade) ❄️ *list before mid-December*
+**Title:** Winter Break Math Review 2nd Grade | Addition, Subtraction, Place Value | Answer Keys
+**Grades:** 2, 3 · **Subject:** Math, Winter · **Type:** Worksheets, Homework, Review · **Price:** $4.50
+**Description:**
+> 20 print-and-go review sheets to keep 2nd grade math facts and 2-digit skills sharp over winter break, or for December review in class.
+>
+> **What's inside**
+> • 4 addition & subtraction facts sheets (to 20, stacked format)
+> • 3 two-digit addition sheets
+> • 3 two-digit subtraction sheets
+> • 2 place value sheets (3-digit numbers)
+> • 4 word problem sheets
+> • 4 multiple-choice mixed review sheets
+> • Complete answer keys
+>
+> Aligned to CCSS 2.OA.A.1, 2.OA.B.2, 2.NBT.A.1, 2.NBT.B.5.
+
+**Tags:** winter break homework, winter math, december math, 2nd grade math review, addition and subtraction, place value, math facts, worksheets, answer key
+
+### 12: Winter Break Math Review (7th Grade) ❄️ *list before mid-December*
+**Title:** Winter Break Math Review 7th Grade | Integers, Equations, Proportions, Percents | Answer Keys
+**Grades:** 7, 8 · **Subject:** Math, Winter · **Type:** Worksheets, Homework, Review · **Price:** $4.50
+**Description:**
+> 20 print-and-go review sheets covering the big 7th grade skills, ready for winter break homework or December review.
+>
+> **What's inside**
+> • 4 integers & order of operations sheets
+> • 3 one- & two-step equations sheets
+> • 3 proportions & unit rates sheets
+> • 2 percents sheets
+> • 4 word problem sheets (equations, discounts, rates, recipes)
+> • 4 multiple-choice mixed review sheets
+> • Complete answer keys
+>
+> Aligned to CCSS 7.NS.A.1, 7.NS.A.3, 7.EE.B.4a, 7.RP.A.2, 7.RP.A.3.
+
+**Tags:** winter break homework, winter math, december math, 7th grade math review, integers, equations, proportions, percents, worksheets, answer key
+
 ---
 
 ## More packs on request

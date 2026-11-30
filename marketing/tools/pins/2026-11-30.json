@@ -1,0 +1,161 @@
+[
+ {
+  "id": "21-winter-packet-2nd",
+  "kicker": "FREE · 2ND GRADE ❄️",
+  "title": "2nd Grade Winter Break Math Review",
+  "sub": "Facts, 2-digit math, place value & word problems · answer key",
+  "ws": {
+   "grade": "2",
+   "skills": [
+    "add_facts",
+    "sub_facts"
+   ],
+   "stacked": true
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "22-winter-packet-4th",
+  "kicker": "FREE · 4TH GRADE ❄️",
+  "title": "4th Grade Winter Break Math Review",
+  "sub": "Multiplication, long division & fractions · answer key",
+  "ws": {
+   "grade": "4",
+   "skills": [
+    "mult_multi",
+    "long_div"
+   ]
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "23-winter-packet-5th",
+  "kicker": "FREE · 5TH GRADE ❄️",
+  "title": "5th Grade Winter Break Math Review",
+  "sub": "Fractions, decimals & order of operations · answer key",
+  "ws": {
+   "grade": "5",
+   "skills": [
+    "frac_add_unlike",
+    "dec_mult"
+   ]
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "24-winter-packet-7th",
+  "kicker": "FREE · 7TH GRADE ❄️",
+  "title": "7th Grade Winter Break Math Review",
+  "sub": "Equations, integers, proportions & percents · answer key",
+  "ws": {
+   "grade": "7",
+   "skills": [
+    "eq_two",
+    "integers"
+   ]
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "25-science-reading-worksheets",
+  "kicker": "NEW · K–8 SCIENCE",
+  "title": "Science Reading Passage Worksheets",
+  "sub": "Written for your grade · answer key included",
+  "lesson": {
+   "h": "Read it. Label it. Graph it.",
+   "items": [
+    "A reading passage at your grade level",
+    "Questions about the passage",
+    "A diagram to complete",
+    "A graph to draw or read"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ],
+   "tag": "SCIENCE WORKSHEET"
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "26-desert-ecosystem-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 4–7",
+  "title": "Desert Ecosystem Reading Worksheet",
+  "sub": "Passage, questions, food chain & graph",
+  "lesson": {
+   "h": "Life in the desert",
+   "items": [
+    "Reading passage on desert plants & animals",
+    "Producers, consumers & decomposers",
+    "Complete the desert food chain",
+    "Read or draw a graph of real data"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ],
+   "tag": "SCIENCE WORKSHEET"
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "27-ecosystems-lesson",
+  "kicker": "FREE LESSON PLAN · SCIENCE",
+  "title": "Ecosystems & Food Webs Lesson Plan",
+  "sub": "Grades 4–7 · slides, worksheet & answer key",
+  "lesson": {
+   "h": "Wolves changed Yellowstone's rivers. How?",
+   "items": [
+    "Producers, consumers & decomposers",
+    "Food chains vs. food webs",
+    "The 10% energy rule",
+    "Practice + exit ticket"
+   ]
+  },
+  "path": "/lesson-plans/ecosystems-and-food-webs/"
+ },
+ {
+  "id": "28-water-filter-stem-lesson",
+  "kicker": "FREE STEM LESSON PLAN",
+  "title": "Design a Water Filter: STEM Lesson",
+  "sub": "Engineering design challenge · slides & worksheet",
+  "lesson": {
+   "h": "Clean water with sand and charcoal?",
+   "items": [
+    "The engineering design process",
+    "Filter layers: gravel, sand & charcoal",
+    "Test clarity, flow rate & cost",
+    "Team roles + design challenge"
+   ]
+  },
+  "path": "/lesson-plans/engineering-a-water-filter/"
+ },
+ {
+  "id": "29-4th-area-perimeter",
+  "kicker": "FREE · 4TH GRADE MATH",
+  "title": "Area & Perimeter Worksheets",
+  "sub": "Printable practice · answer key included",
+  "ws": {
+   "grade": "4",
+   "skills": [
+    "area_perim"
+   ]
+  },
+  "path": "/worksheets/4th-grade-area-and-perimeter/"
+ },
+ {
+  "id": "30-8th-two-step-equations",
+  "kicker": "FREE · 8TH GRADE MATH",
+  "title": "Two-Step Equations Worksheets",
+  "sub": "3 levels incl. negatives · answer key",
+  "ws": {
+   "grade": "8",
+   "skills": [
+    "eq_two"
+   ]
+  },
+  "path": "/worksheets/8th-grade-two-step-equations/"
+ }
+]

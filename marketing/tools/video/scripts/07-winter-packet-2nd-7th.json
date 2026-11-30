@@ -1,0 +1,89 @@
+[
+ {
+  "url": "http://localhost:8765/winter-break-math/",
+  "say": "Second grade or seventh grade, here's a winter break math packet in one tap.",
+  "caption": "2nd grade or 7th grade? Winter packet in one tap ❄️",
+  "card": "<div style='font-size:64px'>❄️</div><div>Winter break math<br>2nd grade → 7th grade</div><div style='font:600 18px Helvetica;color:#ffb38f'>Free · Answer key · No sign-up</div>"
+ },
+ {
+  "say": "Second grade gets addition and subtraction facts, two digit math, place value and word problems.",
+  "caption": "2nd grade: facts, 2-digit math, place value, word problems",
+  "actions": [
+   {
+    "eval": "document.querySelectorAll('.wb-grid .card')[1].scrollIntoView({behavior:'smooth',block:'center'})",
+    "wait": 1000
+   },
+   {
+    "click": "text=Make a 2nd grade winter packet",
+    "wait": 2000
+   },
+   {
+    "scroll": 420,
+    "wait": 900
+   }
+  ]
+ },
+ {
+  "say": "Seventh grade gets equations, integers, proportions and percents.",
+  "caption": "7th grade: equations, integers, proportions, percents",
+  "actions": [
+   {
+    "eval": "location.href='/winter-break-math/'",
+    "wait": 1500
+   },
+   {
+    "eval": "document.querySelectorAll('.wb-grid .card')[6].scrollIntoView({behavior:'smooth',block:'center'})",
+    "wait": 1000
+   },
+   {
+    "click": "text=Make a 7th grade winter packet",
+    "wait": 2000
+   },
+   {
+    "scroll": 420,
+    "wait": 900
+   }
+  ]
+ },
+ {
+  "say": "Every packet comes with an answer key, and it's already done for you.",
+  "caption": "Answer key ✅ already done",
+  "actions": [
+   {
+    "eval": "window.scrollTo({top:0})",
+    "wait": 100
+   },
+   {
+    "click": "[data-ws='tab'][data-v='key']",
+    "wait": 500
+   },
+   {
+    "scroll": 300,
+    "wait": 600
+   }
+  ]
+ },
+ {
+  "say": "And tap new numbers to give every student a different version.",
+  "caption": "“New numbers” = a different version per student 🎲",
+  "actions": [
+   {
+    "click": "[data-ws='tab'][data-v='preview']",
+    "wait": 300
+   },
+   {
+    "click": "[data-ws='reroll']",
+    "wait": 600
+   },
+   {
+    "scroll": 200,
+    "wait": 600
+   }
+  ]
+ },
+ {
+  "say": "Free for first through seventh grade, at launchpoint education dot com.",
+  "caption": "Free · grades 1–7 👇",
+  "card": "<div>🚀 LaunchPoint Education</div><div style='font:800 24px Helvetica;background:#ff6b2c;padding:12px 20px;border-radius:999px'>launchpointeducation.com</div><div style='font:600 16px Helvetica;color:#cdd5ea'>Free K–8 worksheets & lesson plans · Voiceover is AI-generated</div>"
+ }
+]

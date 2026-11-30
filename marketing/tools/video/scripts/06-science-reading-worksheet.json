@@ -1,0 +1,45 @@
+[
+ {
+  "url": "http://localhost:8765/",
+  "mock": { "api/health": true, "api/worksheet": "mock-tundra-3rd.json" },
+  "say": "Science worksheets that actually teach the topic... not just ten random questions.",
+  "caption": "Science worksheets that actually teach the topic 🔬",
+  "card": "<div style='font-size:64px'>🔬</div><div>Science worksheets<br>with a real reading passage</div><div style='font:600 18px Helvetica;color:#ffb38f'>Free · K–8 · Answer key</div>"
+ },
+ {
+  "goto": "http://localhost:8765/#/worksheets?subject=science&grade=3&topic=Ecosystems%20%26%20food%20webs&focus=Arctic%20tundra",
+  "say": "Pick a grade and a specific topic. I chose third grade, arctic tundra.",
+  "caption": "Pick a grade + a specific topic (3rd grade · Arctic tundra)",
+  "actions": [ { "scroll": 260, "wait": 900 }, { "scroll": 260, "wait": 900 } ]
+ },
+ {
+  "say": "It writes a reading passage at that grade level, with the key vocabulary in bold.",
+  "caption": "A grade-level reading passage, vocabulary in bold",
+  "actions": [ { "click": "[data-ws='create']", "wait": 1800 }, { "eval": "document.querySelector('.passage')?.scrollIntoView({behavior:'smooth',block:'start'})", "wait": 1200 }, { "scroll": 260, "wait": 900 } ]
+ },
+ {
+  "say": "Then questions about the passage. Students have to read to answer them.",
+  "caption": "Questions that come from the passage",
+  "actions": [ { "scroll": 420, "wait": 900 }, { "scroll": 420, "wait": 900 } ]
+ },
+ {
+  "say": "Students complete a food chain diagram...",
+  "caption": "Complete the food chain 🦉",
+  "actions": [ { "eval": "document.querySelectorAll('.wq.vis')[0]?.scrollIntoView({behavior:'smooth',block:'center'})", "wait": 1500 } ]
+ },
+ {
+  "say": "and read a graph of real data.",
+  "caption": "Read a graph 📈",
+  "actions": [ { "eval": "document.querySelectorAll('.wq.vis')[1]?.scrollIntoView({behavior:'smooth',block:'center'})", "wait": 1500 } ]
+ },
+ {
+  "say": "The answer key is done for you. Download it as a PDF, or edit it in Word.",
+  "caption": "Answer key ✅ · PDF or Word",
+  "actions": [ { "eval": "window.scrollTo({top:0})", "wait": 300 }, { "click": "[data-ws='tab'][data-v='key']", "wait": 1200 }, { "scroll": 400, "wait": 900 } ]
+ },
+ {
+  "say": "Fifteen science topics, kindergarten to eighth grade. Free, at launchpoint education dot com.",
+  "caption": "15 topics · K–8 · free 👇",
+  "card": "<div>🚀 LaunchPoint Education</div><div style='font:800 24px Helvetica;background:#ff6b2c;padding:12px 20px;border-radius:999px'>launchpointeducation.com</div><div style='font:600 16px Helvetica;color:#cdd5ea'>Free K–8 worksheets & lesson plans · Voiceover is AI-generated</div>"
+ }
+]

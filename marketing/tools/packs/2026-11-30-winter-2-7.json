@@ -1,0 +1,8 @@
+[
+ { "id": "11-winter-break-math-review-2nd", "title": "Winter Break Math Review (2nd Grade)", "sub": "20 printable review sheets · addition & subtraction facts, regrouping, place value · answer keys", "price": "$4.50", "grade": "2", "band": "Grade 2", "columns": 3, "stacked": true, "theme": "winter",
+   "labels": { "add_facts,sub_facts": "addition & subtraction facts", "add_multi": "2-digit addition", "sub_multi": "2-digit subtraction", "place_value": "place value" },
+   "sheets": [[["add_facts","sub_facts"],1,["compute"],21,4],[["add_multi"],0,["compute"],15,3],[["sub_multi"],0,["compute"],15,3],[["place_value"],0,["compute"],12,2],[["add_facts","sub_facts","add_multi","sub_multi"],0,["word"],4,4],[["add_facts","sub_facts","add_multi","sub_multi","place_value"],0,["mc"],10,4]] },
+ { "id": "12-winter-break-math-review-7th", "title": "Winter Break Math Review (7th Grade)", "sub": "20 printable review sheets · integers, equations, proportions, percents · answer keys", "price": "$4.50", "grade": "7", "band": "Grade 7", "columns": 2, "theme": "winter",
+   "labels": { "integers,order_ops": "integers & order of operations", "eq_one,eq_two": "one- & two-step equations", "ratio_prop,unit_rate": "proportions & unit rates", "percent_of": "percents" },
+   "sheets": [[["integers","order_ops"],1,["compute"],16,4],[["eq_one","eq_two"],1,["compute"],14,3],[["ratio_prop","unit_rate"],1,["compute"],12,3],[["percent_of"],1,["compute"],14,2],[["eq_two","percent_of","unit_rate","ratio_prop"],1,["word"],4,4],[["integers","eq_two","ratio_prop","percent_of","order_ops"],1,["mc"],10,4]] }
+]

@@ -17,6 +17,12 @@ Every outreach email sent on LaunchPoint's behalf is logged here: date, recipien
 | 2026-11-23 | Amanda, University of Rhode Island library (email on the guide) | "Websites for Lesson Planning" guide | Suggest the lesson builder | pending |
 | 2026-11-23 | Bethel College (KS) library (email on the guide) | Education guide "Resources for Math" | Suggest the worksheet maker | pending |
 | 2026-11-23 | Sandra Anderson, Alberta Teachers' Association library (email on the guide) | Mathematics "Lesson Plans" guide | Suggest worksheets + lesson plans | pending |
+| 2026-11-30 | Angela Beaton, Minnesota State Moorhead Curriculum Materials Center (email on the guide) | Owns the Education "Lesson Plans" guide | Suggest lesson plans + science/math worksheets | pending |
+| 2026-11-30 | Alison Lehner-Quam, Lehman College (CUNY) library (email on the guide) | Curates "Education – Curriculum Materials" with Science and Math pages | Suggest the science worksheet maker + math worksheets | pending |
+| 2026-11-30 | Melissa Raymer, UNC Wilmington library (email on the guide) | Owns the "Lesson Planning" guide with a Select Websites page | Suggest the lesson builder | pending |
+| 2026-11-30 | Julia Wilbers, St. Charles Community College library (email on the guide) | "Great Websites for Educators: Sites for Lesson Plans" | Suggest the site | pending |
+| 2026-11-30 | Billy Nee, Portland State University library (email on the guide) | "Curriculum & Lesson Plans" guide | Suggest lesson plans + worksheets | pending |
+| 2026-11-30 | Madonna University library reference desk (ref@ address published on the guide) | "Lesson Plan Resources" education guide; Livonia, MI neighbor | Suggest the site (asked them to forward to the guide owner) | pending |
 
 ## 2026-11-23 notes
 Web access was enabled after the owner approved it. Of about 20 sites checked, most use contact forms only (skipped; we only email published addresses). Excluded: Ditch That Textbook (states it doesn't accept unsolicited pitches), and sites that sell competing math curriculum (Math in Demand, Maneuvering the Middle). Next: homeschool bloggers and school or library free-resource pages with published emails.
@@ -30,3 +36,6 @@ Suggested entry for all three: **LaunchPoint Education: free K–8 math workshee
 
 ## What's working (2026-11-23)
 University and school library research guides (LibGuides) convert best: 1 of 8 added us within hours. Look for the guide owner's own email in the page; skip guides that list only a form. Next: more education LibGuides (search "libguides lesson plans", "curriculum materials center", state by state), plus homeschool sites that publish an email.
+
+## 2026-11-30 notes
+6 emails this week (cap 20). Checked 16 education LibGuides; 10 had no owner email (only a form, a "report a problem" link or a general help-desk address), so they were skipped. Murray State was skipped because we already emailed its guide owner. Loyola Chicago's guide was down (503); try it next week. No replies yet from the Nov 23 batch, and none get a second email.
