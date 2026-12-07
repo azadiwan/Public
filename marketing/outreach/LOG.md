@@ -17,12 +17,18 @@ Every outreach email sent on LaunchPoint's behalf is logged here: date, recipien
 | 2026-11-23 | Amanda, University of Rhode Island library (email on the guide) | "Websites for Lesson Planning" guide | Suggest the lesson builder | pending |
 | 2026-11-23 | Bethel College (KS) library (email on the guide) | Education guide "Resources for Math" | Suggest the worksheet maker | pending |
 | 2026-11-23 | Sandra Anderson, Alberta Teachers' Association library (email on the guide) | Mathematics "Lesson Plans" guide | Suggest worksheets + lesson plans | pending |
-| 2026-11-30 | Angela Beaton, Minnesota State Moorhead Curriculum Materials Center (email on the guide) | Owns the Education "Lesson Plans" guide | Suggest lesson plans + science/math worksheets | pending |
+| 2026-11-30 | Angela Beaton, Minnesota State Moorhead Curriculum Materials Center (email on the guide) | Owns the Education "Lesson Plans" guide | Suggest lesson plans + science/math worksheets | auto-reply: on leave until early Dec |
 | 2026-11-30 | Alison Lehner-Quam, Lehman College (CUNY) library (email on the guide) | Curates "Education – Curriculum Materials" with Science and Math pages | Suggest the science worksheet maker + math worksheets | pending |
 | 2026-11-30 | Melissa Raymer, UNC Wilmington library (email on the guide) | Owns the "Lesson Planning" guide with a Select Websites page | Suggest the lesson builder | pending |
-| 2026-11-30 | Julia Wilbers, St. Charles Community College library (email on the guide) | "Great Websites for Educators: Sites for Lesson Plans" | Suggest the site | pending |
+| 2026-11-30 | Julia Wilbers, St. Charles Community College library (email on the guide) | "Great Websites for Educators: Sites for Lesson Plans" | Suggest the site | auto-reply: out of office |
 | 2026-11-30 | Billy Nee, Portland State University library (email on the guide) | "Curriculum & Lesson Plans" guide | Suggest lesson plans + worksheets | pending |
 | 2026-11-30 | Madonna University library reference desk (ref@ address published on the guide) | "Lesson Plan Resources" education guide; Livonia, MI neighbor | Suggest the site (asked them to forward to the guide owner) | pending |
+| 2026-12-07 | Grace Skalinder, San José State University library (email on the guide) | "Mathematics Resources for Education (K-12)" guide; Classroom Materials page lists Math-Drills | Suggest the math worksheet maker + winter page | pending |
+| 2026-12-07 | Abigail Morgan, Miami University Instructional Materials Center (email on the guide) | IMC "Lesson Planning Resources" guide (CK-12, PhET, Share My Lesson) | Suggest lesson builder + science worksheets | pending |
+| 2026-12-07 | Brianna Ritchison, UW-Whitewater library (email on the guide) | "Math Education (PreK-12)" guide | Suggest the math worksheet maker | pending |
+| 2026-12-07 | Kimberly Grotewold, Texas A&M–San Antonio library (email on the guide) | "Math Methods PreK-12" research guide | Suggest the math worksheet maker + winter page | pending |
+| 2026-12-07 | Naomi Schemm, SMU library (email on the guide) | "Resources for K-12: By Subject" guide | Suggest math + science worksheets and lesson plans | pending |
+| 2026-12-07 | Micky Carignano, Western Michigan University library (email on the guide) | Owns the "Science Education" guide (Curricular resources); Michigan neighbor. Different person from Brad Dennis (WMU, Nov 23) | Suggest the science worksheet maker | pending |
 
 ## 2026-11-23 notes
 Web access was enabled after the owner approved it. Of about 20 sites checked, most use contact forms only (skipped; we only email published addresses). Excluded: Ditch That Textbook (states it doesn't accept unsolicited pitches), and sites that sell competing math curriculum (Math in Demand, Maneuvering the Middle). Next: homeschool bloggers and school or library free-resource pages with published emails.
@@ -39,3 +45,6 @@ University and school library research guides (LibGuides) convert best: 1 of 8 a
 
 ## 2026-11-30 notes
 6 emails this week (cap 20). Checked 16 education LibGuides; 10 had no owner email (only a form, a "report a problem" link or a general help-desk address), so they were skipped. Murray State was skipped because we already emailed its guide owner. Loyola Chicago's guide was down (503); try it next week. No replies yet from the Nov 23 batch, and none get a second email.
+
+## 2026-12-07 notes
+6 emails this week (cap 20). Checked 18 more education LibGuides; 12 had no owner email (form, general help desk or "report a problem" only) or a 404, so they were skipped. No real replies yet from the Nov 30 batch (2 out-of-office auto-replies); none get a second email.

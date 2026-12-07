@@ -1,0 +1,45 @@
+[
+ {
+  "url": "http://localhost:8765/",
+  "mock": { "api/health": true, "api/worksheet": "mock-coral-7th.json" },
+  "say": "Teaching ecosystems in middle school? Here's a coral reef worksheet that actually goes deep.",
+  "caption": "Middle school ecosystems worksheet that goes deep 🪸",
+  "card": "<div style='font-size:64px'>🪸</div><div>7th grade science<br>Coral reef worksheet</div><div style='font:600 18px Helvetica;color:#ffb38f'>Reading passage · diagrams · graph · answer key</div>"
+ },
+ {
+  "goto": "http://localhost:8765/#/worksheets?subject=science&grade=7&topic=Ecosystems%20%26%20food%20webs&focus=Ocean%20%26%20coral%20reefs",
+  "say": "Pick seventh grade, ecosystems, then the exact focus. Ocean and coral reefs.",
+  "caption": "7th grade → Ecosystems → Ocean & coral reefs",
+  "actions": [ { "scroll": 260, "wait": 900 }, { "scroll": 260, "wait": 900 } ]
+ },
+ {
+  "say": "You get a seventh grade reading passage, with the key science words in bold.",
+  "caption": "A 7th grade reading passage, key terms in bold",
+  "actions": [ { "click": "[data-ws='create']", "wait": 1800 }, { "eval": "document.querySelector('.passage')?.scrollIntoView({behavior:'smooth',block:'start'})", "wait": 1200 }, { "scroll": 300, "wait": 900 } ]
+ },
+ {
+  "say": "Then questions that make students go back to the text, and explain their thinking.",
+  "caption": "Text-based questions + explain-your-thinking",
+  "actions": [ { "scroll": 450, "wait": 900 }, { "scroll": 450, "wait": 900 } ]
+ },
+ {
+  "say": "Two diagrams to complete...",
+  "caption": "Two diagrams to complete",
+  "actions": [ { "eval": "document.querySelectorAll('.wq.vis')[0]?.scrollIntoView({behavior:'smooth',block:'center'})", "wait": 1300 }, { "eval": "document.querySelectorAll('.wq.vis')[1]?.scrollIntoView({behavior:'smooth',block:'center'})", "wait": 1300 } ]
+ },
+ {
+  "say": "and a graph to read and interpret.",
+  "caption": "A graph to read and interpret 📈",
+  "actions": [ { "eval": "document.querySelectorAll('.wq.vis')[2]?.scrollIntoView({behavior:'smooth',block:'center'})", "wait": 1500 } ]
+ },
+ {
+  "say": "The answer key is already written. Download a PDF, or edit it in Word.",
+  "caption": "Answer key ✅ · PDF or Word",
+  "actions": [ { "eval": "window.scrollTo({top:0})", "wait": 100 }, { "click": "[data-ws='tab'][data-v='key']", "wait": 600 }, { "scroll": 350, "wait": 700 } ]
+ },
+ {
+  "say": "Fifteen science topics, kindergarten through eighth grade, at launchpoint education dot com.",
+  "caption": "15 topics · K–8 👇",
+  "card": "<div>🚀 LaunchPoint Education</div><div style='font:800 24px Helvetica;background:#ff6b2c;padding:12px 20px;border-radius:999px'>launchpointeducation.com</div><div style='font:600 16px Helvetica;color:#cdd5ea'>Free K–8 worksheets & lesson plans · Voiceover is AI-generated</div>"
+ }
+]
