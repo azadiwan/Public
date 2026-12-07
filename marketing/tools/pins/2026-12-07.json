@@ -1,0 +1,207 @@
+[
+ {
+  "id": "31-winter-packet-1st",
+  "kicker": "FREE · 1ST GRADE ❄️",
+  "title": "1st Grade Winter Break Math Review",
+  "sub": "Addition & subtraction facts within 20 · answer key",
+  "ws": {
+   "grade": "1",
+   "skills": [
+    "add_facts",
+    "sub_facts"
+   ],
+   "stacked": true
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "32-winter-packet-8th",
+  "kicker": "NEW · 8TH GRADE ❄️",
+  "title": "8th Grade Winter Break Math Review",
+  "sub": "Order of operations, two-step equations & more · answer key",
+  "ws": {
+   "grade": "8",
+   "skills": [
+    "order_ops",
+    "eq_two"
+   ]
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "33-winter-packets-1-8",
+  "kicker": "FREE · GRADES 1–8 ❄️",
+  "title": "Free Winter Break Math Packets",
+  "sub": "Pick a grade · fresh problems · answer keys",
+  "lesson": {
+   "tag": "WINTER BREAK MATH",
+   "h": "One click per grade",
+   "items": [
+    "1st–2nd: facts, place value, word problems",
+    "3rd–5th: multiplication, division, fractions",
+    "6th–7th: ratios, integers, equations",
+    "8th: pre-algebra review"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/winter-break-math/"
+ },
+ {
+  "id": "34-water-cycle-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 2–5",
+  "title": "Water Cycle Reading Worksheet",
+  "sub": "Passage, questions, cycle diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Where does rain come from?",
+   "items": [
+    "Reading passage at your grade level",
+    "Evaporation, condensation & precipitation",
+    "A diagram to complete",
+    "Read or draw a graph"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "35-moon-phases-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 1–8",
+  "title": "Moon Phases Reading Worksheet",
+  "sub": "Passage, questions, diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Why does the moon change shape?",
+   "items": [
+    "Reading passage at your grade level",
+    "Questions about the passage",
+    "A diagram to complete",
+    "Answer key included"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "36-rock-cycle-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 3–7",
+  "title": "Rock Cycle Reading Worksheet",
+  "sub": "Passage, questions, cycle diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "How does a rock change?",
+   "items": [
+    "Igneous, sedimentary & metamorphic",
+    "Questions about the passage",
+    "A diagram to complete",
+    "Answer key included"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "37-digestive-system-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 3–7",
+  "title": "Digestive System Reading Worksheet",
+  "sub": "Passage, questions, diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Follow your lunch!",
+   "items": [
+    "Reading passage at your grade level",
+    "Mouth to small intestine, step by step",
+    "A diagram to complete",
+    "Answer key included"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "38-butterfly-life-cycle-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 2–5",
+  "title": "Butterfly Life Cycle Reading Worksheet",
+  "sub": "Passage, questions & life cycle diagram",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Egg, larva, pupa, adult",
+   "items": [
+    "Reading passage at your grade level",
+    "Questions about the passage",
+    "A diagram to complete",
+    "Answer key included"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "39-arctic-tundra-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 4–7",
+  "title": "Arctic Tundra Reading Worksheet",
+  "sub": "Passage, food chain & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Life in the frozen north",
+   "items": [
+    "Plants & animals of the tundra",
+    "Questions about the passage",
+    "Complete the tundra food chain",
+    "Read or draw a graph"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "40-newtons-laws-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 6–8",
+  "title": "Newton's Laws Reading Worksheet",
+  "sub": "Passage, questions, diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Forces & motion, explained",
+   "items": [
+    "Newton's three laws in plain language",
+    "Questions about the passage",
+    "A diagram to complete",
+    "Read or draw a graph"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ }
+]

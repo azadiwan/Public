@@ -1,0 +1,8 @@
+[
+ { "id": "13-winter-break-math-review-1st", "title": "Winter Break Math Review (1st Grade)", "sub": "20 printable review sheets · addition & subtraction facts within 20, word problems · answer keys", "price": "$4.50", "grade": "1", "band": "Grade 1", "columns": 3, "stacked": true, "theme": "winter",
+   "labels": { "add_facts": "addition facts", "sub_facts": "subtraction facts", "add_facts,sub_facts": "mixed facts within 20" },
+   "sheets": [[["add_facts"],0,["compute"],21,4],[["sub_facts"],0,["compute"],21,4],[["add_facts","sub_facts"],1,["compute"],21,5],[["add_facts","sub_facts"],0,["word"],4,4],[["add_facts","sub_facts"],1,["mc"],10,3]] },
+ { "id": "14-winter-break-math-review-8th", "title": "Winter Break Math Review (8th Grade)", "sub": "20 printable review sheets · integers, order of operations, two-step equations, proportions, percents · answer keys", "price": "$4.50", "grade": "8", "band": "Grade 8", "columns": 2, "theme": "winter",
+   "labels": { "integers,order_ops": "integers & order of operations", "eq_one,eq_two": "one- & two-step equations", "eq_two": "two-step equations with negatives", "ratio_prop,percent_of": "proportions & percents" },
+   "sheets": [[["integers","order_ops"],2,["compute"],16,4],[["eq_one","eq_two"],1,["compute"],14,3],[["eq_two"],2,["compute"],14,2],[["ratio_prop","percent_of"],2,["compute"],12,3],[["eq_two","percent_of","unit_rate","ratio_prop"],2,["word"],4,4],[["integers","eq_two","ratio_prop","percent_of","order_ops"],2,["mc"],10,4]] }
+]

@@ -131,3 +131,17 @@ File: `07-winter-packet-2nd-7th.mp4` (27 s)
 > #teachersoftiktok #teachertok #winterbreak #mathteacher #2ndgradeteacher #7thgrademath #middleschoolteacher
 
 For both: keep the original sound (it's the voiceover) and turn ON "AI-generated content".
+
+## Video 8: 7th grade coral reef science worksheet (week of Dec 7)
+File: `08-science-coral-reef-7th.mp4` (35 s)
+**Caption:**
+> Middle school ecosystems worksheet that actually goes deep 🪸 7th grade → Ecosystems → Ocean & coral reefs: a grade-level reading passage, text-based questions, two diagrams and a graph to interpret. Answer key included, PDF or Word: launchpointeducation.com/science-worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #scienceteacher #middleschoolscience #7thgradescience #ecosystems #teacherhacks
+
+## Video 9: Winter packets, 1st and 8th grade (week of Dec 7)
+File: `09-winter-packet-1st-8th.mp4` (27 s)
+**Caption:**
+> 1st grade or 8th grade, winter break math in one tap ❄️ Facts within 20 for 1st; NEW 8th grade pre-algebra review (integers, order of operations, equations, percents). Answer key done, new numbers for every student. Free: launchpointeducation.com/winter-break-math Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #winterbreak #mathteacher #1stgradeteacher #8thgrademath #middleschoolteacher

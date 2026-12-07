@@ -255,6 +255,43 @@ For each pack: **Add new resource › Digital download**, upload the PDF, add th
 
 **Tags:** winter break homework, winter math, december math, 7th grade math review, integers, equations, proportions, percents, worksheets, answer key
 
+### 13: Winter Break Math Review (1st Grade) ❄️ *list before mid-December*
+**Title:** Winter Break Math Review 1st Grade | Addition & Subtraction Facts to 20 | Word Problems | Answer Keys
+**Grades:** 1, 2 · **Subject:** Math, Winter · **Type:** Worksheets, Homework, Review · **Price:** $4.50
+**Description:**
+> 20 print-and-go review sheets to keep 1st grade addition and subtraction facts strong over winter break, or for December review and centers.
+>
+> **What's inside**
+> • 4 addition facts sheets (stacked format)
+> • 4 subtraction facts sheets
+> • 5 mixed facts sheets within 20
+> • 4 word problem sheets
+> • 3 multiple-choice review sheets
+> • Complete answer keys
+>
+> Aligned to CCSS 1.OA.A.1, 1.OA.C.6.
+
+**Tags:** winter break homework, winter math, december math, 1st grade math review, addition facts, subtraction facts, math fluency, worksheets, answer key
+
+### 14: Winter Break Math Review (8th Grade) ❄️ *list before mid-December*
+**Title:** Winter Break Math Review 8th Grade | Integers, Two-Step Equations, Proportions, Percents | Answer Keys
+**Grades:** 8, 9 · **Subject:** Math, Algebra, Winter · **Type:** Worksheets, Homework, Review · **Price:** $4.50
+**Description:**
+> 20 print-and-go pre-algebra review sheets for 8th grade, ready for winter break homework or a December spiral review.
+>
+> **What's inside**
+> • 4 integers & order of operations sheets
+> • 3 one- & two-step equations sheets
+> • 2 two-step equations sheets with negative solutions
+> • 3 proportions & percents sheets
+> • 4 word problem sheets (equations, discounts, rates, recipes)
+> • 4 multiple-choice mixed review sheets
+> • Complete answer keys
+>
+> Reviews CCSS 7.NS.A.1, 7.EE.B.4a, 7.RP.A.3 and supports 8.EE.C.7.
+
+**Tags:** winter break homework, winter math, december math, 8th grade math review, pre-algebra, two-step equations, integers, proportions, percents, answer key
+
 ---
 
 ## More packs on request
