@@ -1,0 +1,173 @@
+[
+ {
+  "id": "41-5th-multiplying-decimals",
+  "kicker": "FREE · 5TH GRADE MATH",
+  "title": "Multiplying Decimals Worksheets",
+  "sub": "Printable practice · answer key included",
+  "ws": {
+   "grade": "5",
+   "skills": [
+    "dec_mult"
+   ]
+  },
+  "path": "/worksheets/5th-grade-multiplying-decimals/"
+ },
+ {
+  "id": "42-seasons-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 2–6",
+  "title": "Why We Have Seasons: Reading Worksheet",
+  "sub": "Passage, questions, diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Why is it cold in January?",
+   "items": [
+    "Reading passage at your grade level",
+    "Earth's tilt & the seasons",
+    "A diagram to complete",
+    "Read or draw a graph"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "43-7th-integers",
+  "kicker": "FREE · 7TH GRADE MATH",
+  "title": "Adding & Subtracting Integers",
+  "sub": "Printable practice · answer key included",
+  "ws": {
+   "grade": "7",
+   "skills": [
+    "integers"
+   ]
+  },
+  "path": "/worksheets/7th-grade-adding-and-subtracting-integers/"
+ },
+ {
+  "id": "44-hibernation-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 2–5",
+  "title": "Migration & Hibernation Reading Worksheet",
+  "sub": "Passage, questions & a diagram",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "Where do animals go in winter?",
+   "items": [
+    "Reading passage at your grade level",
+    "Migration vs. hibernation",
+    "Questions about the passage",
+    "A diagram to complete"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "45-6th-order-of-operations",
+  "kicker": "FREE · 6TH GRADE MATH",
+  "title": "Order of Operations Worksheets",
+  "sub": "Printable practice · answer key included",
+  "ws": {
+   "grade": "6",
+   "skills": [
+    "order_ops"
+   ]
+  },
+  "path": "/worksheets/6th-grade-order-of-operations/"
+ },
+ {
+  "id": "46-circulatory-system-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 3–7",
+  "title": "Circulatory System Reading Worksheet",
+  "sub": "Passage, questions, diagram & graph",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "How does blood get everywhere?",
+   "items": [
+    "Reading passage at your grade level",
+    "Heart, arteries, veins & capillaries",
+    "A diagram to complete",
+    "Read or draw a graph"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "47-4th-multi-digit-multiplication",
+  "kicker": "FREE · 4TH GRADE MATH",
+  "title": "Multi-Digit Multiplication Worksheets",
+  "sub": "Printable practice · answer key included",
+  "ws": {
+   "grade": "4",
+   "skills": [
+    "mult_multi"
+   ],
+   "stacked": true
+  },
+  "path": "/worksheets/4th-grade-multi-digit-multiplication/"
+ },
+ {
+  "id": "48-plant-animal-cells-worksheet",
+  "kicker": "SCIENCE WORKSHEET · GR 6–8",
+  "title": "Plant vs. Animal Cells Reading Worksheet",
+  "sub": "Passage, questions & a diagram",
+  "lesson": {
+   "tag": "SCIENCE WORKSHEET",
+   "h": "What makes a plant cell different?",
+   "items": [
+    "Reading passage at your grade level",
+    "Cell wall, chloroplasts & more",
+    "Questions about the passage",
+    "A diagram to complete"
+   ],
+   "chips": [
+    "📄 PDF",
+    "📝 Word",
+    "✅ Answer key"
+   ]
+  },
+  "path": "/science-worksheets/"
+ },
+ {
+  "id": "49-2nd-multi-digit-subtraction",
+  "kicker": "FREE · 2ND GRADE MATH",
+  "title": "Multi-Digit Subtraction Worksheets",
+  "sub": "Printable practice · answer key included",
+  "ws": {
+   "grade": "2",
+   "skills": [
+    "sub_multi"
+   ],
+   "stacked": true
+  },
+  "path": "/worksheets/2nd-grade-multi-digit-subtraction/"
+ },
+ {
+  "id": "50-forces-motion-lesson",
+  "kicker": "FREE LESSON PLAN · SCIENCE",
+  "title": "Forces & Motion Lesson Plan",
+  "sub": "Grades 3–8 · slides, worksheet & answer key",
+  "lesson": {
+   "h": "Why does a rolling ball stop?",
+   "items": [
+    "Pushes, pulls, friction & gravity",
+    "Balanced vs. unbalanced forces",
+    "Newton's three laws",
+    "Practice + exit ticket"
+   ]
+  },
+  "path": "/lesson-plans/forces-and-motion/"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ { "id": "15-decimals-5th", "title": "5th Grade Decimals: Add, Subtract & Multiply", "sub": "18 worksheets · adding, subtracting & multiplying decimals · 3 levels · answer keys", "price": "$5.00", "grade": "5", "band": "Grade 5", "columns": 2, "labels": { "dec_add": "add & subtract", "dec_mult": "multiply", "dec_add,dec_mult": "mixed" },
+   "sheets": [[["dec_add"],0,["compute"],16,3],[["dec_add"],1,["compute"],16,3],[["dec_mult"],0,["compute"],16,3],[["dec_mult"],1,["compute"],16,3],[["dec_add","dec_mult"],2,["compute"],16,2],[["dec_add","dec_mult"],1,["mc"],10,4]] },
+ { "id": "16-integers-order-of-operations-6-7", "title": "Integers & Order of Operations (Grades 6–7)", "sub": "18 worksheets · adding & subtracting integers · order of operations · 3 levels · answer keys", "price": "$5.00", "grade": "7", "band": "Grades 6–7", "columns": 2, "labels": { "integers": "integer", "order_ops": "order of operations" },
+   "sheets": [[["integers"],0,["compute"],20,3],[["integers"],1,["compute"],20,3],[["integers"],2,["compute"],20,2],[["order_ops"],0,["compute"],16,3],[["order_ops"],1,["compute"],16,3],[["integers","order_ops"],1,["mc"],10,4]] }
+]

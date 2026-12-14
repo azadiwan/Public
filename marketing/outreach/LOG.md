@@ -29,6 +29,11 @@ Every outreach email sent on LaunchPoint's behalf is logged here: date, recipien
 | 2026-12-07 | Kimberly Grotewold, Texas A&M–San Antonio library (email on the guide) | "Math Methods PreK-12" research guide | Suggest the math worksheet maker + winter page | pending |
 | 2026-12-07 | Naomi Schemm, SMU library (email on the guide) | "Resources for K-12: By Subject" guide | Suggest math + science worksheets and lesson plans | pending |
 | 2026-12-07 | Micky Carignano, Western Michigan University library (email on the guide) | Owns the "Science Education" guide (Curricular resources); Michigan neighbor. Different person from Brad Dennis (WMU, Nov 23) | Suggest the science worksheet maker | pending |
+| 2026-12-14 | Andrea Koeppe, University of St. Thomas library (email on the guide) | "Curriculum and Teaching Resources" guide with Mathematics and Science pages | Suggest math + science worksheets and lesson plans | pending |
+| 2026-12-14 | Katie Albright, Otterbein University library (email on the guide) | "Middle Childhood Education" guide; Education Websites page (EdSitement, NSDL) | Suggest middle school math + science worksheets | pending |
+| 2026-12-14 | Kayla Van Osten, Widener University library (email on the guide) | "Curriculum, Lesson Plans, & Teaching Activities K-12" guide with a Science page | Suggest science + math worksheets | pending |
+| 2026-12-14 | Karla Jones, Southern Connecticut State University library (email on the guide) | "STEM Education" guide; Websites page (PBS Lesson Plans, TeachersFirst, Science Buddies) | Suggest science worksheets + STEM lessons | pending |
+| 2026-12-14 | Lisa Czirr, SUNY Cortland Fralick Teaching Materials Center (email on the guide) | TMC guide with "Curricular Links by Subject" | Suggest math + science worksheets | pending |
 
 ## 2026-11-23 notes
 Web access was enabled after the owner approved it. Of about 20 sites checked, most use contact forms only (skipped; we only email published addresses). Excluded: Ditch That Textbook (states it doesn't accept unsolicited pitches), and sites that sell competing math curriculum (Math in Demand, Maneuvering the Middle). Next: homeschool bloggers and school or library free-resource pages with published emails.
@@ -48,3 +53,6 @@ University and school library research guides (LibGuides) convert best: 1 of 8 a
 
 ## 2026-12-07 notes
 6 emails this week (cap 20). Checked 18 more education LibGuides; 12 had no owner email (form, general help desk or "report a problem" only) or a 404, so they were skipped. No real replies yet from the Nov 30 batch (2 out-of-office auto-replies); none get a second email.
+
+## 2026-12-14 notes
+5 emails this week (cap 20). Checked 21 more education guides; most list only a "Report a problem" address (CSU Channel Islands, Stanford, Westfield State), a general help desk (Lesley, Relay) or no email (ASU, Illinois State is high school only), so they were skipped. No real replies yet from the Nov 30 or Dec 7 batches; none get a second email.

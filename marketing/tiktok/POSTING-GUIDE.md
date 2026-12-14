@@ -145,3 +145,17 @@ File: `09-winter-packet-1st-8th.mp4` (27 s)
 > 1st grade or 8th grade, winter break math in one tap ❄️ Facts within 20 for 1st; NEW 8th grade pre-algebra review (integers, order of operations, equations, percents). Answer key done, new numbers for every student. Free: launchpointeducation.com/winter-break-math Voiceover is AI-generated.
 >
 > #teachersoftiktok #teachertok #winterbreak #mathteacher #1stgradeteacher #8thgrademath #middleschoolteacher
+
+## Video 10: 4th grade "why we have seasons" science worksheet (week of Dec 14)
+File: `10-science-seasons-4th.mp4`
+**Caption:**
+> Why is it cold in January? 🌍 4th grade → Weather & climate → Why we have seasons: a reading passage on Earth's tilt, text-based questions (including the "closer to the sun" myth), an orbit cycle, a hemisphere sort and a daylight graph. Answer key included, PDF or Word: launchpointeducation.com/science-worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #scienceteacher #4thgradeteacher #elementaryscience #wintersolstice #teacherhacks
+
+## Video 11: 5th grade multiplying decimals worksheet (week of Dec 14)
+File: `11-decimals-5th.mp4`
+**Caption:**
+> 5th grade decimals worksheet in 10 seconds ✖️ Pick the skill, tap create, and the answer key is already done. Tap "New numbers" for a different version for every student. Free, no sign-up: launchpointeducation.com/worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #mathteacher #5thgradeteacher #5thgrademath #decimals #teacherhacks
