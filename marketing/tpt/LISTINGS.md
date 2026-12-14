@@ -294,5 +294,43 @@ For each pack: **Add new resource › Digital download**, upload the PDF, add th
 
 ---
 
+### 15: 5th Grade Decimals: Add, Subtract & Multiply
+**Title:** 5th Grade Decimals Worksheets | Add, Subtract & Multiply Decimals | 3 Levels | Answer Keys
+**Grades:** 5, 6 · **Subject:** Math, Decimals · **Type:** Worksheets, Homework, Centers · **Price:** $5.00
+**Description:**
+> 18 print-and-go decimal practice sheets for 5th grade, from tenths to hundredths, with three levels so every student can work at the right pace.
+>
+> **What's inside**
+> • 3 easier + 3 on-grade adding & subtracting decimals sheets (tenths, then hundredths)
+> • 3 easier sheets: multiplying a decimal by a whole number
+> • 3 on-grade sheets: multiplying decimals by decimals
+> • 2 challenge sheets mixing all three operations with larger numbers
+> • 4 multiple-choice review sheets (great for test prep)
+> • Complete answer keys
+>
+> Aligned to CCSS 5.NBT.B.7.
+
+**Tags:** decimals, 5th grade math, adding decimals, subtracting decimals, multiplying decimals, place value, worksheets, answer key, test prep, January math
+
+### 16: Integers & Order of Operations (Grades 6–7)
+**Title:** Adding & Subtracting Integers and Order of Operations Worksheets | Grades 6–7 | 3 Levels | Answer Keys
+**Grades:** 6, 7 · **Subject:** Math, Pre-Algebra · **Type:** Worksheets, Homework, Review · **Price:** $5.00
+**Description:**
+> 18 print-and-go sheets on the two skills that trip students up most before algebra: integer operations and order of operations.
+>
+> **What's inside**
+> • 3 easier integer sheets (numbers from −10 to 10)
+> • 3 on-grade integer sheets (−20 to 20)
+> • 2 challenge integer sheets (−50 to 50)
+> • 3 easier + 3 on-grade order of operations sheets (with and without parentheses)
+> • 4 multiple-choice mixed review sheets
+> • Complete answer keys
+>
+> Aligned to CCSS 7.NS.A.1 and 6.EE.A.2c.
+
+**Tags:** integers, adding integers, subtracting integers, negative numbers, order of operations, PEMDAS, 6th grade math, 7th grade math, pre-algebra, answer key
+
+---
+
 ## More packs on request
 Every pack is generated, so new ones take minutes: any math skill on the site, any grade, any level mix, plus seasonal versions (Halloween, Thanksgiving, winter, testing season). Bundles of 3–4 packs at about 20% off sell well on TpT.

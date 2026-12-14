@@ -39,7 +39,7 @@ for (const pr of PRODUCTS) {
   .tou{margin-top:.35in;font-size:13px;color:#555;line-height:1.5}</style></head><body>
   <div class="pg c"><span class="tag">${pr.theme==="winter"?"❄ WINTER REVIEW · ":""}${pr.band.toUpperCase()} MATH</span>${pr.theme==="winter"?'<div style="position:absolute;top:.55in;right:.7in;font-size:120px;opacity:.9">❄️</div>':""}
   <h1>${pr.title.replace(/\s*\(.*\)/, "")}</h1><p class="s">${pr.sub}</p>
-  <div class="box"><b>Inside:</b><br>${pr.sheets.map(([s, dd, t, c, n]) => `• ${n} × ${t.includes("word") ? "word problem" : t.includes("mc") ? "multiple-choice review" : (pr.theme==="winter"?(pr.labels||{})[s.join()]||s.join():["easier", "on-grade", "challenge"][dd])} sheets (${c} problems each)`).join("<br>")}<br>• Complete answer keys</div>
+  <div class="box"><b>Inside:</b><br>${pr.sheets.map(([s, dd, t, c, n]) => `• ${n} × ${t.includes("word") ? "word problem" : t.includes("mc") ? "multiple-choice review" : (pr.theme==="winter"?(pr.labels||{})[s.join()]||s.join():["easier", "on-grade", "challenge"][dd]+((pr.labels||{})[s.join()]?" "+pr.labels[s.join()]:""))} sheets (${c} problems each)`).join("<br>")}<br>• Complete answer keys</div>
   <div class="brand"><span>🚀 LaunchPoint Education</span><span>www.launchpointeducation.com</span></div></div>
   <div class="pg h"><h2>How to use this pack</h2><ul>
   <li><b>Print and go:</b> every sheet has name, date and score lines. Practice sheets fit on one page.</li>
