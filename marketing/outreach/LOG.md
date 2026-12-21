@@ -56,3 +56,6 @@ University and school library research guides (LibGuides) convert best: 1 of 8 a
 
 ## 2026-12-14 notes
 5 emails this week (cap 20). Checked 21 more education guides; most list only a "Report a problem" address (CSU Channel Islands, Stanford, Westfield State), a general help desk (Lesley, Relay) or no email (ASU, Illinois State is high school only), so they were skipped. No real replies yet from the Nov 30 or Dec 7 batches; none get a second email.
+
+## 2026-12-21 notes
+0 emails this week. The Gmail connector has been signed out since Dec 18, so outreach and inbox checks are paused until it's reconnected. No replies from earlier batches were seen before it went offline; none get a second email.

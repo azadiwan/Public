@@ -159,3 +159,17 @@ File: `11-decimals-5th.mp4`
 > 5th grade decimals worksheet in 10 seconds ✖️ Pick the skill, tap create, and the answer key is already done. Tap "New numbers" for a different version for every student. Free, no sign-up: launchpointeducation.com/worksheets Voiceover is AI-generated.
 >
 > #teachersoftiktok #teachertok #mathteacher #5thgradeteacher #5thgrademath #decimals #teacherhacks
+
+## Video 12: 3rd grade melting & freezing science worksheet (week of Dec 21)
+File: `12-science-melting-3rd.mp4` (39 s)
+**Caption:**
+> Snow day science 🧊 3rd grade → States of matter → Melting & freezing: a reading passage on melting points and reversible changes, text-based questions (including why road crews salt icy roads), a melting/freezing cycle, a sort and a freezer temperature graph. Answer key included, PDF or Word: launchpointeducation.com/science-worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #scienceteacher #3rdgradeteacher #elementaryscience #statesofmatter #winterscience
+
+## Video 13: 4th grade area & perimeter worksheet (week of Dec 21)
+File: `13-area-perimeter-4th.mp4` (29 s)
+**Caption:**
+> 4th grade area & perimeter in 10 seconds 📐 Area and perimeter mixed on every sheet (plus fencing word problems), so kids have to read each question. Answer key already done; tap "New numbers" for a different version for every student. Free, no sign-up: launchpointeducation.com/worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #mathteacher #4thgradeteacher #4thgrademath #areaandperimeter #teacherhacks
