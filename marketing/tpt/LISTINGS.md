@@ -332,5 +332,46 @@ For each pack: **Add new resource › Digital download**, upload the PDF, add th
 
 ---
 
+### 17: Place Value & Rounding (Grades 3–4)
+**Title:** Place Value and Rounding Worksheets | Grades 3–4 | Round to 10, 100 & 1,000 | 3 Levels | Answer Keys
+**Grades:** 3, 4 · **Subject:** Math · **Type:** Worksheets, Homework, Review · **Price:** $5.00
+**Description:**
+> 18 print-and-go sheets for place value and rounding, from 3-digit numbers up to 5-digit numbers.
+>
+> **What's inside**
+> • 3 easier place value sheets (value of a digit in 3-digit numbers)
+> • 3 on-grade place value sheets (5-digit numbers)
+> • 3 easier rounding sheets (nearest 10)
+> • 3 on-grade rounding sheets (nearest 100)
+> • 2 challenge rounding sheets (nearest 1,000)
+> • 4 multiple-choice mixed review sheets
+> • Complete answer keys
+>
+> Aligned to CCSS 3.NBT.A.1, 4.NBT.A.2 and 4.NBT.A.3.
+
+**Tags:** place value, rounding, rounding to the nearest 10, rounding to the nearest 100, 3rd grade math, 4th grade math, digit value, number sense, worksheets, answer key
+
+---
+
+### 18: Area & Perimeter of Rectangles (Grades 3–5)
+**Title:** Area and Perimeter of Rectangles Worksheets | Grades 3–5 | Missing Side Lengths | 3 Levels | Answer Keys
+**Grades:** 3, 4, 5 · **Subject:** Math, Geometry · **Type:** Worksheets, Homework, Review · **Price:** $5.00
+**Description:**
+> 18 print-and-go sheets that mix area and perimeter on every page, so students have to read each question carefully.
+>
+> **What's inside**
+> • 5 easier sheets (side lengths up to 9)
+> • 5 on-grade sheets (side lengths up to 15)
+> • 4 challenge sheets that add missing side lengths ("A rectangle has an area of 132 square m. Its length is 22 m. What is its width?")
+> • 4 multiple-choice review sheets
+> • Units in inches, feet, centimeters and meters
+> • Complete answer keys
+>
+> Aligned to CCSS 3.MD.C.7, 3.MD.D.8 and 4.MD.A.3.
+
+**Tags:** area and perimeter, area, perimeter, rectangles, missing side length, 3rd grade math, 4th grade math, 5th grade math, geometry, answer key
+
+---
+
 ## More packs on request
 Every pack is generated, so new ones take minutes: any math skill on the site, any grade, any level mix, plus seasonal versions (Halloween, Thanksgiving, winter, testing season). Bundles of 3–4 packs at about 20% off sell well on TpT.

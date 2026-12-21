@@ -1,0 +1,8 @@
+[
+ { "id": "17-place-value-rounding-3-4", "title": "Place Value & Rounding (Grades 3–4)", "sub": "18 worksheets · digit values · rounding to 10, 100 & 1,000 · 3 levels · answer keys", "price": "$5.00", "grade": "4", "band": "Grades 3–4", "columns": 2,
+   "labels": { "place_value": "place value", "rounding": "rounding", "place_value,rounding": "mixed" },
+   "sheets": [[["place_value"],0,["compute"],12,3],[["place_value"],1,["compute"],12,3],[["rounding"],0,["compute"],16,3],[["rounding"],1,["compute"],16,3],[["rounding"],2,["compute"],12,2],[["place_value","rounding"],1,["mc"],10,4]] },
+ { "id": "18-area-perimeter-3-5", "title": "Area & Perimeter of Rectangles (Grades 3–5)", "sub": "18 worksheets · area & perimeter · missing side lengths · 3 levels · answer keys", "price": "$5.00", "grade": "4", "band": "Grades 3–5", "columns": 1,
+   "labels": { "area_perim": "area & perimeter" },
+   "sheets": [[["area_perim"],0,["compute"],12,5],[["area_perim"],1,["compute"],12,5],[["area_perim"],2,["compute"],12,4],[["area_perim"],1,["mc"],10,4]] }
+]

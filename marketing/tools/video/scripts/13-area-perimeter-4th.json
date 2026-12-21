@@ -1,0 +1,77 @@
+[
+ {
+  "url": "http://localhost:8765/worksheets/4th-grade-area-and-perimeter/",
+  "say": "Fourth grade area and perimeter worksheet, with an answer key, in about ten seconds.",
+  "caption": "4th grade area & perimeter in 10 seconds ⏱️",
+  "card": "<div style='font-size:64px'>📐</div><div>4th grade math<br>Area & perimeter</div><div style='font:600 18px Helvetica;color:#ffb38f'>Free · Answer key · No sign-up</div>"
+ },
+ {
+  "say": "Pick your grade and skill. Here, fourth grade area and perimeter.",
+  "caption": "Grade 4 → Area & perimeter",
+  "actions": [
+   {
+    "scroll": 250,
+    "wait": 900
+   },
+   {
+    "scroll": -250,
+    "wait": 700
+   }
+  ]
+ },
+ {
+  "say": "Tap create, and you get a printable worksheet that mixes area and perimeter, so kids have to read every question.",
+  "caption": "Area + perimeter mixed, so kids read each question 👀",
+  "actions": [
+   {
+    "click": "text=Create this worksheet free",
+    "wait": 2200
+   },
+   {
+    "scroll": 380,
+    "wait": 1000
+   }
+  ]
+ },
+ {
+  "say": "And the answer key is already done for you, ready to print or download.",
+  "caption": "Answer key ✅ already done",
+  "actions": [
+   {
+    "eval": "window.scrollTo({top:0})",
+    "wait": 100
+   },
+   {
+    "click": "[data-ws='tab'][data-v='key']",
+    "wait": 400
+   },
+   {
+    "scroll": 300,
+    "wait": 500
+   }
+  ]
+ },
+ {
+  "say": "Tap new numbers to give every student a different version.",
+  "caption": "“New numbers” = a different version per student 🎲",
+  "actions": [
+   {
+    "click": "[data-ws='tab'][data-v='preview']",
+    "wait": 300
+   },
+   {
+    "click": "[data-ws='reroll']",
+    "wait": 700
+   },
+   {
+    "scroll": 200,
+    "wait": 700
+   }
+  ]
+ },
+ {
+  "say": "Every math skill from kindergarten to eighth grade, free at launchpoint education dot com.",
+  "caption": "Every K–8 math skill, free 👇",
+  "card": "<div>🚀 LaunchPoint Education</div><div style='font:800 24px Helvetica;background:#ff6b2c;padding:12px 20px;border-radius:999px'>launchpointeducation.com</div><div style='font:600 16px Helvetica;color:#cdd5ea'>Free K–8 worksheets & lesson plans · Voiceover is AI-generated</div>"
+ }
+]
