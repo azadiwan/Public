@@ -173,3 +173,17 @@ File: `13-area-perimeter-4th.mp4` (29 s)
 > 4th grade area & perimeter in 10 seconds 📐 Area and perimeter mixed on every sheet (plus fencing word problems), so kids have to read each question. Answer key already done; tap "New numbers" for a different version for every student. Free, no sign-up: launchpointeducation.com/worksheets Voiceover is AI-generated.
 >
 > #teachersoftiktok #teachertok #mathteacher #4thgradeteacher #4thgrademath #areaandperimeter #teacherhacks
+
+## Video 14: 5th grade multi-digit multiplication worksheet (week of Dec 28)
+File: `14-multi-digit-multiplication-5th.mp4` (30 s)
+**Caption:**
+> Back-from-break math warm-up in 10 seconds ✖️ 5th grade multi-digit multiplication: computation plus word problems with room to show work. Answer key already done; tap "New numbers" for a different version for every student. Free, no sign-up: launchpointeducation.com/worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #mathteacher #5thgradeteacher #5thgrademath #multiplication #backtoschool
+
+## Video 15: 6th grade multiplying fractions worksheet (week of Dec 28)
+File: `15-multiplying-fractions-6th.mp4` (28 s)
+**Caption:**
+> 6th grade multiplying fractions in 10 seconds 🍕 Every answer in simplest form, answer key already done, and "New numbers" makes a different version for every student. Free, no sign-up: launchpointeducation.com/worksheets Voiceover is AI-generated.
+>
+> #teachersoftiktok #teachertok #mathteacher #6thgradeteacher #middleschoolmath #fractions #teacherhacks
