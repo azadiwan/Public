@@ -1,0 +1,144 @@
+[
+ {
+  "id": "19-multi-digit-multiplication-4-5",
+  "title": "Multi-Digit Multiplication (Grades 4–5)",
+  "sub": "18 worksheets · 2-digit × 1-digit · 3-digit × 1-digit · 2-digit × 2-digit · answer keys",
+  "price": "$5.00",
+  "grade": "4",
+  "band": "Grades 4–5",
+  "columns": 3,
+  "stacked": true,
+  "labels": {
+   "mult_multi": "multiplication"
+  },
+  "sheets": [
+   [
+    [
+     "mult_multi"
+    ],
+    0,
+    [
+     "compute"
+    ],
+    18,
+    5
+   ],
+   [
+    [
+     "mult_multi"
+    ],
+    1,
+    [
+     "compute"
+    ],
+    18,
+    5
+   ],
+   [
+    [
+     "mult_multi"
+    ],
+    2,
+    [
+     "compute"
+    ],
+    12,
+    4
+   ],
+   [
+    [
+     "mult_multi"
+    ],
+    1,
+    [
+     "mc"
+    ],
+    10,
+    4
+   ]
+  ]
+ },
+ {
+  "id": "20-multiplying-fractions-5-6",
+  "title": "Multiplying & Simplifying Fractions (Grades 5–6)",
+  "sub": "18 worksheets · simplifying fractions · multiplying fractions · 3 levels · answer keys",
+  "price": "$5.00",
+  "grade": "5",
+  "band": "Grades 5–6",
+  "columns": 2,
+  "labels": {
+   "frac_simplify": "simplifying",
+   "frac_mult": "multiplying",
+   "frac_simplify,frac_mult": "mixed"
+  },
+  "sheets": [
+   [
+    [
+     "frac_simplify"
+    ],
+    0,
+    [
+     "compute"
+    ],
+    16,
+    3
+   ],
+   [
+    [
+     "frac_simplify"
+    ],
+    1,
+    [
+     "compute"
+    ],
+    16,
+    3
+   ],
+   [
+    [
+     "frac_mult"
+    ],
+    0,
+    [
+     "compute"
+    ],
+    16,
+    3
+   ],
+   [
+    [
+     "frac_mult"
+    ],
+    1,
+    [
+     "compute"
+    ],
+    16,
+    3
+   ],
+   [
+    [
+     "frac_mult"
+    ],
+    2,
+    [
+     "compute"
+    ],
+    16,
+    2
+   ],
+   [
+    [
+     "frac_simplify",
+     "frac_mult"
+    ],
+    1,
+    [
+     "mc"
+    ],
+    10,
+    4
+   ]
+  ]
+ }
+]

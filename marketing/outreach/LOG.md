@@ -59,3 +59,6 @@ University and school library research guides (LibGuides) convert best: 1 of 8 a
 
 ## 2026-12-21 notes
 0 emails this week. The Gmail connector has been signed out since Dec 18, so outreach and inbox checks are paused until it's reconnected. No replies from earlier batches were seen before it went offline; none get a second email.
+
+## 2026-12-28 notes
+0 emails this week. Gmail is still signed out (since Dec 18), so outreach and every inbox check since then are paused. When it's reconnected, the first inbox check covers everything since Dec 18 before any new outreach goes out. No earlier contact gets a second email.

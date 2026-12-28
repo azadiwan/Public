@@ -373,5 +373,43 @@ For each pack: **Add new resource › Digital download**, upload the PDF, add th
 
 ---
 
+### 19: Multi-Digit Multiplication (Grades 4–5)
+**Title:** Multi-Digit Multiplication Worksheets | Grades 4–5 | 2-Digit × 1-Digit to 2-Digit × 2-Digit | Answer Keys
+**Grades:** 4, 5 · **Subject:** Math, Basic Operations · **Type:** Worksheets, Homework, Review · **Price:** $5.00
+**Description:**
+> 18 print-and-go sheets that build multi-digit multiplication one step at a time, with every problem written vertically so students can show their work.
+>
+> **What's inside**
+> • 5 easier sheets: 2-digit × 1-digit (18 problems each)
+> • 5 on-grade sheets: 3-digit × 1-digit (18 problems each)
+> • 4 challenge sheets: 2-digit × 2-digit, with room to work (12 problems each)
+> • 4 multiple-choice review sheets (10 problems each)
+> • Complete answer keys
+>
+> Aligned to CCSS 4.NBT.B.5 and 5.NBT.B.5.
+
+**Tags:** multi-digit multiplication, multiplication, 2 digit by 1 digit, 3 digit by 1 digit, 2 digit by 2 digit, 4th grade math, 5th grade math, homework, answer key
+
+---
+
+### 20: Multiplying & Simplifying Fractions (Grades 5–6)
+**Title:** Multiplying Fractions and Simplifying Fractions Worksheets | Grades 5–6 | 3 Levels | Answer Keys
+**Grades:** 5, 6 · **Subject:** Math, Fractions · **Type:** Worksheets, Homework, Review · **Price:** $5.00
+**Description:**
+> 18 print-and-go sheets that practice simplifying fractions first, then multiplying fractions and writing each product in simplest form.
+>
+> **What's inside**
+> • 6 simplifying sheets: 3 easier, 3 on-grade (16 problems each)
+> • 6 multiplying sheets: 3 easier, 3 on-grade (16 problems each)
+> • 2 challenge sheets that include fractions greater than 1
+> • 4 mixed multiple-choice review sheets (10 problems each)
+> • Complete answer keys, with every answer in simplest form
+>
+> Aligned to CCSS 5.NF.B.4 and 4.NF.A.1.
+
+**Tags:** multiplying fractions, simplifying fractions, simplest form, equivalent fractions, 5th grade math, 6th grade math, fractions worksheets, answer key
+
+---
+
 ## More packs on request
 Every pack is generated, so new ones take minutes: any math skill on the site, any grade, any level mix, plus seasonal versions (Halloween, Thanksgiving, winter, testing season). Bundles of 3–4 packs at about 20% off sell well on TpT.

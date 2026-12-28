@@ -103,7 +103,8 @@ window.App = window.App || {};
     if (!m) return [];
     const n = parseFloat(m[0].replace(/,/g, "")); if (!isFinite(n)) return [];
     const dec = (m[1] || "").length - (m[1] ? 1 : 0);
-    const mk = (x) => str.slice(0, m.index) + (dec ? x.toFixed(dec) : fmt(Math.round(x))) + str.slice(m.index + m[0].length);
+    const commas = /,/.test(m[0]); /* match the answer's own style, so the right choice is not the only one without a thousands comma */
+    const mk = (x) => str.slice(0, m.index) + (dec ? x.toFixed(dec) : commas ? fmt(Math.round(x)) : String(Math.round(x))) + str.slice(m.index + m[0].length);
     const fm = str.match(/^(\d+) ?(\d+)?\/(\d+)$/);
     if (fm) { // fractions: nudge numerator and denominator, keep them sensible
       const [num, den] = fm[2] ? [+fm[2], +fm[3]] : [+fm[1], +fm[3]], whole = fm[2] ? fm[1] + " " : "";
@@ -115,7 +116,9 @@ window.App = window.App || {};
   const mcChoices = (r, answer, wrong, fixed) => {
     if (fixed) return fixed.slice();
     const nonNeg = !/^-/.test(String(answer));
-    const pool = uniq([...(wrong || []), ...numericWrong(r, answer)]).filter((w) => w !== String(answer) && w !== "NaN" && !/undefined/.test(w) && !(nonNeg && /^-|^0\/|\/0$/.test(w)));
+    const val = (s) => { s = String(s).replace(/,/g, "").trim(); let m = s.match(/^(-?\d+) (\d+)\/(\d+)$/); if (m) return +m[1] + m[2] / m[3]; m = s.match(/^(-?\d+)\/(\d+)$/); if (m) return m[1] / m[2]; return /^-?\d+(\.\d+)?$/.test(s) ? +s : NaN; };
+    const av = val(answer), same = (w) => isFinite(av) && Math.abs(val(w) - av) < 1e-9; /* e.g. 2/4 when the answer is 1/2: a second right answer */
+    const pool = uniq([...(wrong || []), ...numericWrong(r, answer)]).filter((w) => w !== String(answer) && w !== "NaN" && !/undefined/.test(w) && !(nonNeg && /^-|^0\/|\/0$/.test(w)) && !same(w));
     return r.shuffle([String(answer), ...r.shuffle(pool).slice(0, 3)]);
   };
 
